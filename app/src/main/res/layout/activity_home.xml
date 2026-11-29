@@ -2,14 +2,15 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFF9F2"
-    android:fillViewport="true">
+    android:background="#FFF4EB"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="22dp">
+        android:padding="20dp">
 
         <!-- Header -->
         <LinearLayout
@@ -18,177 +19,146 @@
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
-            <LinearLayout
+            <TextView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:orientation="vertical">
+                android:text="🚌 B-TRACK"
+                android:textColor="#172B4D"
+                android:textSize="25sp"
+                android:textStyle="bold" />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="B-TRACK 🚌"
-                    android:textColor="#172B4D"
-                    android:textSize="25sp"
-                    android:textStyle="bold"/>
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="College Bus Tracker"
-                    android:textColor="#6698CC"
-                    android:textSize="13sp"/>
-
-            </LinearLayout>
+            <TextView
+                android:id="@+id/tvProfile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:text="👤"
+                android:textSize="23sp" />
 
             <TextView
                 android:id="@+id/tvNotification"
-                android:layout_width="45dp"
-                android:layout_height="45dp"
-                android:gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
                 android:text="🔔"
-                android:textSize="24sp"/>
+                android:textSize="23sp" />
 
         </LinearLayout>
 
-        <!-- Welcome Section -->
+        <!-- Welcome -->
         <TextView
-            android:layout_width="wrap_content"
+            android:id="@+id/tvWelcome"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="35dp"
+            android:layout_marginTop="30dp"
             android:text="Hello, Student! 👋"
             android:textColor="#172B4D"
             android:textSize="27sp"
-            android:textStyle="bold"/>
+            android:textStyle="bold" />
 
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="Where are you going today?"
-            android:textColor="#6698CC"
-            android:textSize="16sp"/>
-
-        <!-- Next Bus Card -->
-        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
-            android:background="#172B4D"
-            android:orientation="vertical"
-            android:padding="22dp">
+            android:layout_marginTop="7dp"
+            android:text="Your campus journey starts here."
+            android:textColor="#777777"
+            android:textSize="15sp" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="YOUR NEXT BUS"
-                android:textColor="#F2D88F"
-                android:textSize="13sp"
-                android:textStyle="bold"/>
+        <!-- Campus Illustration -->
+        <ImageView
+            android:id="@+id/ivCampusBus"
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:layout_marginTop="22dp"
+            android:contentDescription="B-TRACK campus and college bus illustration"
+            android:scaleType="fitCenter"
+            android:src="@drawable/btrack_campus_illustration" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="15dp"
-                android:text="🚌"
-                android:textSize="42sp"/>
+        <!-- Intro -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:text="Your ride, your route, your campus!"
+            android:textColor="#172B4D"
+            android:textSize="19sp"
+            android:textStyle="bold" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:text="No bus selected"
-                android:textColor="#FFFFFF"
-                android:textSize="21sp"
-                android:textStyle="bold"/>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="7dp"
-                android:text="Choose a bus route to view timings"
-                android:textColor="#DCE8F5"
-                android:textSize="14sp"/>
-
-        </LinearLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Explore your college bus routes and stay updated with your daily commute."
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp" />
 
         <!-- Explore Routes -->
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
-            android:text="Explore Routes"
-            android:textColor="#172B4D"
-            android:textSize="21sp"
-            android:textStyle="bold"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="Find your college bus route easily."
-            android:textColor="#777777"
-            android:textSize="14sp"/>
-
-        <Button
             android:id="@+id/btnExploreRoutes"
             android:layout_width="match_parent"
             android:layout_height="58dp"
-            android:layout_marginTop="18dp"
-            android:backgroundTint="#F08C21"
-            android:text="EXPLORE BUS ROUTES"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_button_orange"
+            android:gravity="center"
+            android:text="Explore Bus Routes  →"
             android:textColor="#FFFFFF"
-            android:textStyle="bold"
-            android:textSize="15sp"/>
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
-        <!-- Quick Access -->
+        <!-- Track My Bus -->
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
-            android:text="Quick Access"
-            android:textColor="#172B4D"
-            android:textSize="21sp"
-            android:textStyle="bold"/>
-
-        <LinearLayout
+            android:id="@+id/btnTrackBus"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="18dp"
-            android:orientation="horizontal">
+            android:layout_height="55dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_button_navy"
+            android:gravity="center"
+            android:text="🚌  Track My Bus"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
-            <Button
-                android:id="@+id/btnTimings"
-                android:layout_width="0dp"
-                android:layout_height="55dp"
-                android:layout_weight="1"
-                android:layout_marginEnd="6dp"
-                android:backgroundTint="#6698CC"
-                android:text="Timings"
-                android:textColor="#FFFFFF"/>
+        <!-- My Favorites -->
+        <TextView
+            android:id="@+id/btnFavorites"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_button_orange"
+            android:gravity="center"
+            android:text="❤️  My Favorites"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
-            <Button
-                android:id="@+id/btnFavorites"
-                android:layout_width="0dp"
-                android:layout_height="55dp"
-                android:layout_weight="1"
-                android:layout_marginStart="6dp"
-                android:backgroundTint="#E36888"
-                android:text="Favorites"
-                android:textColor="#FFFFFF"/>
-
-        </LinearLayout>
+        <!-- Settings -->
+        <TextView
+            android:id="@+id/btnSettings"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_button_navy"
+            android:gravity="center"
+            android:text="⚙  Settings"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
         <!-- Footer -->
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_gravity="center"
-            android:layout_marginTop="35dp"
-            android:layout_marginBottom="15dp"
-            android:text="Your Journey, Our Priority ❤️"
-            android:textColor="#6698CC"
-            android:textSize="13sp"/>
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_home_feature"
+            android:gravity="center"
+            android:padding="18dp"
+            android:text="Made for a smoother campus commute 💙"
+            android:textColor="#172B4D"
+            android:textSize="13sp" />
 
     </LinearLayout>
 

@@ -1,0 +1,108 @@
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="190dp"
+    android:viewportWidth="320"
+    android:viewportHeight="190">
+
+    <!-- Ground shadow -->
+    <path
+        android:fillColor="#B8C9DF"
+        android:pathData="M35,158 Q160,178 292,158 Q160,185 35,158Z" />
+
+    <!-- Bus body -->
+    <path
+        android:fillColor="#FFC94D"
+        android:strokeColor="#172B4D"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:pathData="M30,65 Q30,35 60,35 L270,35 Q295,35 295,62 L295,137 L30,137 Z" />
+
+    <!-- Front windshield -->
+    <path
+        android:fillColor="#8FC5F2"
+        android:strokeColor="#172B4D"
+        android:strokeWidth="4"
+        android:pathData="M43,55 Q43,46 57,46 L108,46 L108,96 L43,96 Z" />
+
+    <!-- Side windows -->
+    <path
+        android:fillColor="#8FC5F2"
+        android:strokeColor="#172B4D"
+        android:strokeWidth="3"
+        android:pathData="M119,46 L157,46 L157,96 L119,96 Z" />
+
+    <path
+        android:fillColor="#8FC5F2"
+        android:strokeColor="#172B4D"
+        android:strokeWidth="3"
+        android:pathData="M166,46 L204,46 L204,96 L166,96 Z" />
+
+    <path
+        android:fillColor="#8FC5F2"
+        android:strokeColor="#172B4D"
+        android:strokeWidth="3"
+        android:pathData="M213,46 L251,46 L251,96 L213,96 Z" />
+
+    <path
+        android:fillColor="#8FC5F2"
+        android:strokeColor="#172B4D"
+        android:strokeWidth="3"
+        android:pathData="M260,46 L276,46 Q285,46 285,58 L285,96 L260,96 Z" />
+
+    <!-- Window reflections -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.65"
+        android:pathData="M51,54 L59,54 L49,83 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.55"
+        android:pathData="M126,53 L133,53 L124,80 Z" />
+
+    <!-- Bus lower panel -->
+    <path
+        android:fillColor="#F3AA32"
+        android:pathData="M34,105 L291,105 L291,132 L34,132 Z" />
+
+    <!-- Bus label -->
+    <path
+        android:fillColor="#172B4D"
+        android:pathData="M119,110 L257,110 L257,127 L119,127 Z" />
+
+    <!-- Wheels -->
+    <path
+        android:fillColor="#172B4D"
+        android:pathData="M59,128 A25,25 0,1 0,109 128 A25,25 0,1 0,59 128" />
+
+    <path
+        android:fillColor="#172B4D"
+        android:pathData="M224,128 A25,25 0,1 0,274 128 A25,25 0,1 0,224 128" />
+
+    <path
+        android:fillColor="#AEBBD0"
+        android:pathData="M69,128 A15,15 0,1 0,99 128 A15,15 0,1 0,69 128" />
+
+    <path
+        android:fillColor="#AEBBD0"
+        android:pathData="M234,128 A15,15 0,1 0,264 128 A15,15 0,1 0,234 128" />
+
+    <!-- Front bumper -->
+    <path
+        android:fillColor="#172B4D"
+        android:pathData="M28,117 L48,117 L48,139 L28,139 Z" />
+
+    <!-- Headlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#172B4D"
+        android:strokeWidth="3"
+        android:pathData="M32,103 A8,8 0,1 0,48 103 A8,8 0,1 0,32 103" />
+
+    <!-- Side mirror -->
+    <path
+        android:fillColor="#172B4D"
+        android:pathData="M25,65 L32,65 L32,92 L25,92 Z" />
+
+</vector>

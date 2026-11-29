@@ -2,7 +2,9 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFF9F2">
+    android:background="#FFF9F2"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -10,139 +12,193 @@
         android:orientation="vertical"
         android:padding="22dp">
 
+        <!-- App Branding -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="B-TRACK 🚌"
-            android:textColor="#F08C21"
+            android:textColor="#24364B"
             android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <!-- Page Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Route Details"
+            android:textColor="#24364B"
+            android:textSize="28sp"
             android:textStyle="bold" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
-            android:text="Route Details"
-            android:textColor="#222222"
-            android:textSize="28sp"
-            android:textStyle="bold" />
+            android:layout_marginTop="6dp"
+            android:text="Your college bus route information"
+            android:textColor="#777777"
+            android:textSize="14sp" />
 
+        <!-- Route Header -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
+            android:layout_marginTop="25dp"
             android:background="#24364B"
             android:orientation="vertical"
-            android:padding="22dp">
+            android:padding="24dp">
 
             <TextView
                 android:id="@+id/tvRouteNumber"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="ROUTE 01"
-                android:textColor="#F2D88F"
+                android:text="ROUTE W-1"
+                android:textColor="#F08C21"
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/tvRouteTitle"
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:text="College Bus Route 01"
+                android:layout_marginTop="12dp"
+                android:text="KRMU Bus Route W-1"
                 android:textColor="#FFFFFF"
-                android:textSize="23sp"
+                android:textSize="24sp"
                 android:textStyle="bold" />
 
         </LinearLayout>
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="25dp"
-            android:text="Route Overview"
-            android:textColor="#222222"
-            android:textSize="20sp"
-            android:textStyle="bold" />
-
+        <!-- Morning Route Information -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:background="#FFFFFF"
+            android:layout_marginTop="22dp"
+            android:background="#E7F0F8"
             android:orientation="vertical"
-            android:padding="18dp">
+            android:padding="20dp">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Starting Point"
-                android:textColor="#6698CC"
-                android:textSize="14sp"
+                android:text="MORNING ROUTE INFORMATION"
+                android:textColor="#24364B"
+                android:textSize="16sp"
                 android:textStyle="bold" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Bus Starting Time"
+                android:textColor="#777777"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvStartingTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 android:layout_marginTop="5dp"
-                android:text="To be updated"
-                android:textColor="#222222"
-                android:textSize="17sp" />
+                android:text="Not available"
+                android:textColor="#24364B"
+                android:textSize="21sp"
+                android:textStyle="bold" />
 
             <View
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
-                android:layout_marginTop="15dp"
-                android:layout_marginBottom="15dp"
-                android:background="#EEEEEE" />
+                android:layout_marginTop="18dp"
+                android:background="#CCD9E5" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Destination"
-                android:textColor="#6698CC"
-                android:textSize="14sp"
+                android:layout_marginTop="18dp"
+                android:text="First Listed Pickup Stop"
+                android:textColor="#777777"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvFirstPickup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Not available"
+                android:textColor="#24364B"
+                android:textSize="19sp"
                 android:textStyle="bold" />
 
             <TextView
+                android:id="@+id/tvFirstPickupTime"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="5dp"
-                android:text="College Campus"
-                android:textColor="#222222"
-                android:textSize="17sp" />
+                android:text="Pickup Time: --"
+                android:textColor="#24364B"
+                android:textSize="14sp" />
 
         </LinearLayout>
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="25dp"
-            android:text="Route Information"
-            android:textColor="#222222"
-            android:textSize="20sp"
-            android:textStyle="bold" />
-
+        <!-- Route Information Note -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:background="#F2E0D2"
+            android:layout_marginTop="18dp"
+            android:background="#F5E8D8"
             android:padding="16dp"
-            android:text="View all stops covered by this bus route. Stop details and timings will be updated."
-            android:textColor="#444444"
-            android:textSize="15sp" />
+            android:text="The starting point and campus arrival time are not specified in the available university roster."
+            android:textColor="#66513D"
+            android:textSize="13sp"
+            android:lineSpacingExtra="4dp" />
 
+        <!-- Add to Favorites Button -->
+        <Button
+            android:id="@+id/btnFavorite"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#E91E63"
+            android:text="❤️ Add to Favorites"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- View Stops Button -->
         <Button
             android:id="@+id/btnViewStops"
             android:layout_width="match_parent"
             android:layout_height="55dp"
             android:layout_marginTop="25dp"
             android:backgroundTint="#F08C21"
-            android:text="VIEW BUS STOPS"
+            android:text="View All Bus Stops"
+            android:textAllCaps="false"
             android:textColor="#FFFFFF"
             android:textSize="16sp"
             android:textStyle="bold" />
+
+        <!-- Track Bus Button -->
+        <Button
+            android:id="@+id/btnTrackBus"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="#24364B"
+            android:text="🚌 Track This Bus"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:text="Your Journey, Our Priority ❤️"
+            android:textColor="#777777"
+            android:textSize="13sp" />
 
     </LinearLayout>
 

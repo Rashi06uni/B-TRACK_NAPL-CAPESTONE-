@@ -36,6 +36,7 @@
             android:textColor="#6698CC"
             android:textSize="15sp" />
 
+        <!-- Email -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -56,6 +57,7 @@
             android:inputType="textEmailAddress"
             android:textSize="15sp" />
 
+        <!-- Password -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -76,6 +78,7 @@
             android:inputType="textPassword"
             android:textSize="15sp" />
 
+        <!-- Forgot Password -->
         <TextView
             android:id="@+id/tvForgotPassword"
             android:layout_width="wrap_content"
@@ -87,6 +90,7 @@
             android:textStyle="bold"
             android:textSize="14sp" />
 
+        <!-- Login Button -->
         <Button
             android:id="@+id/btnLogin"
             android:layout_width="match_parent"
@@ -98,6 +102,7 @@
             android:textStyle="bold"
             android:backgroundTint="#F08C21" />
 
+        <!-- Register -->
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
